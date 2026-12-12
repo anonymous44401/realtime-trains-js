@@ -18,17 +18,19 @@ Maintained and managed by anonymous4401/anonymous44401
 
 ## About this package
 
-**realtime-trains-js** is an open-source JavaScript API wrapper designed to allow you to access data directly from the Realtime Trains API, in a simple and user-friendly way. This library returns data back to you as objects.
+**realtime-trains-js** is an open-source JavaScript API wrapper designed to allow you to access data directly from the Realtime Trains API, in a simple, object-oriented way.
 
 This package can be used for anything railway related, whether you're a rail enthusiast or commuter. The package can be used in **personal** applications or for **personal** rail data access. For **commercial** use, you should contact [Realtime Trains](https://www.realtimetrains.co.uk/). More information can be found on their [API home page](https://api-portal.rtt.io/welcome/).
 
-realtime-trains-js is **not** affiliated with [Realtime Trains](https://www.realtimetrains.co.uk/).
+`realtime-trains-js` is **not** affiliated with [Realtime Trains](https://www.realtimetrains.co.uk/).
 
 ## What can I do with this package?
 
-This package allows you to access data directly from the [Realtime Trains API](https://api-portal.rtt.io/welcome/) in object form.
+This package allows you to access data directly from the [Realtime Trains API](https://api-portal.rtt.io/welcome/) in object form. `realtime-trains-js` is designed with web applications in mind, so if you're creating a web application, `realtime-trains-js` is for you.
 
-If you're familiar with `realtime-trains-py`, then you'll be familiar with our three complexity modes. Due to the nature of JavaScript, realtime-trains-js only offers one complexity mode (with a raw option), which returns data as objects. The main reason for this is that JavaScript is mainly used for web applications, so implementing a display for these wouldn't work. If you're confused, check out the [documentation](https://github.com/anonymous44401/realtime-trains-js/wiki/Home).
+If you're familiar with [`realtime-trains-py`](https://github.com/anonymous44401/realtime-trains-py), then you'll be familiar with our three complexity modes. Since `realtime-trains-js` is designed for web applications, the library only offers one complexity mode, with a raw option. in `realtime-trains-js`, all data is returned as objects.
+
+Check out the [documentation](https://github.com/anonymous44401/realtime-trains-js/wiki/Home).
 
 
 ## Installation Instructions
@@ -40,7 +42,7 @@ Once installed, you can import the library. Place the lines below in your file o
 ```js
 import { RealtimeTrainsJs } from "path/to/folder/lib/index.js";
 
-let rtt = RealtimeTrainsJs("<your_request_token>")
+const rtt = RealtimeTrainsJs("<your_request_token>");
 ```
 
 Check out our full [setup guide](https://github.com/anonymous44401/realtime-trains-js/wiki/Setup) for more help setting up.
@@ -55,13 +57,13 @@ You'll need an account for the [Realtime Trains API](https://api-portal.rtt.io/w
 ###### The example below will return all CRS codes and TIPLOCs for London Liverpool Street.
 
 ```js
-rtt.lookup("", "London Liverpool Street")
+rtt.lookup(null, "London Liverpool Street")
 ```
 
 ###### The example below will return the location(s) for LST (London Liverpool Street).
 
 ```js
-rtt.lookup("LST", "")
+rtt.lookup("LST", null)
 ```
 
 ###### The example below will return a boolean (true/false) if LST is a code for London Liverpool Street.
@@ -72,10 +74,10 @@ rtt.lookup("LST", "London Liverpool Street")
 
 #### Get Departures
 
-###### The example below will return up to 15 rows on the departure board for London King's Cross at the time you run the program.
+###### The example below will return the departure board for London King's Cross at the time you run the program.
 
 ```js
-rtt.get_departures("KNGX", 15)
+rtt.get_departures("KNGX")
 ```
 
 #### Get Service
