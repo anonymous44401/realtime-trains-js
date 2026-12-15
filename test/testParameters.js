@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import InvalidTIPLOCProvided from "../lib/internal/errors.js";
-import createParameters from "../lib/internal/utilities.js";
+import { InvalidTIPLOCProvided } from "../lib/internal/errors.js";
+import { createParameters } from "../lib/internal/utilities.js";
 import { describe, it } from "mocha";
 
 // Test createParameters
