@@ -1,0 +1,23 @@
+{
+    "locations": [
+        {
+            "namespace": "gb-nr",
+            "description": "London Kings Cross",
+            "shortCode": "KGX",
+            "longCode": "KNGX",
+            "uniqueIdentity": "gb-nr:KNGX"
+        },
+        {
+            "namespace": "gb-nr",
+            "description": "Kings Cross Ballast Sdg",
+            "longCode": "KNGXBAL",
+            "uniqueIdentity": "gb-nr:KNGXBAL"
+        },
+        {
+            "namespace": "gb-nr",
+            "description": "Kings Cross East Sidings",
+            "longCode": "KNGXESG",
+            "uniqueIdentity": "gb-nr:KNGXESG"
+        }
+    ]
+} 

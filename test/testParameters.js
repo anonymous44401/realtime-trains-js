@@ -37,7 +37,7 @@ describe('createParameters', () => {
     // Test when a TIPLOC, both filters are given and timeTolerance and detailed are true
     it('Test if TIPLOC, both filters given and timeTolerance and detailed are true', () => {
         const parameters = createParameters("KNGX", "PBRO", "YORK", "", "", "", "", true, true);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "gb-nr:PBRO",
             "filterTo": "gb-nr:YORK",
@@ -48,13 +48,13 @@ describe('createParameters', () => {
             "detailed": "true",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC and a timeFrom are given
     it('Test if TIPLOC and a timeFrom given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "", "", "", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -64,13 +64,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC, a timeFrom and timeTo are given
     it('Test if TIPLOC, a timeFrom and timeTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "", "23:59:59", "", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -80,13 +80,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC and timeTo are given
     it('Test if TIPLOC and timeTo given', () => {
         const parameters = createParameters("KNGX", "", "", "", "", "23:59:59", "", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -96,13 +96,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC and dateFrom are given
     it('Test if TIPLOC and dateFrom given', () => {
         const parameters = createParameters("KNGX", "", "", "", "2027-01-01", "", "", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -112,13 +112,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC, dateFrom and dateTo are given
     it('Test if TIPLOC, dateFrom and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "", "2027-01-01", "", "2027-01-01", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -128,13 +128,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC, timeFrom, dateFrom and dateTo are given
     it('Test if TIPLOC, timeFrom, dateFrom and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "2027-01-01", "", "2027-01-01", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -144,13 +144,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when a TIPLOC, timeFrom, dateFrom, timeTo and dateTo are given
     it('Test if TIPLOC, timeFrom, dateFrom, timeTo and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "2027-01-01", "15:00:00", "2027-01-01", false, false);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "",
             "filterTo": "",
@@ -160,13 +160,13 @@ describe('createParameters', () => {
             "detailed": "false",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 
     // Test when all parameters are given
     it('Test if all parameters are given', () => {
         const parameters = createParameters("KNGX", "PBRO", "YORK", "10:00:00", "2027-01-01", "15:00:00", "2027-01-01", true, true);
-        const expectedParams = {
+        const expected = {
             "code": "gb-nr:KNGX",
             "filterFrom": "gb-nr:PBRO",
             "filterTo": "gb-nr:YORK",
@@ -176,6 +176,6 @@ describe('createParameters', () => {
             "detailed": "true",
         };
 
-        assert.deepStrictEqual(parameters, expectedParams);
+        assert.deepStrictEqual(parameters, expected);
     });
 });

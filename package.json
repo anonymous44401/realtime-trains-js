@@ -16,7 +16,7 @@
   "main": "index.js",
   "directories": {
     "lib": "lib",
-    "tests": "tests"
+    "tests": "test"
   },
   "scripts": {
     "test": "mocha"

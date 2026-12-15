@@ -1,0 +1,354 @@
+{
+    "systemStatus": {
+        "realtimeNetworkRail": "OK",
+        "rttCore": "OK"
+    },
+    "query": {
+        "location": {
+            "namespace": "gb-nr",
+            "description": "London Kings Cross",
+            "shortCodes": [
+                "KGX"
+            ],
+            "longCodes": [
+                "KNGX"
+            ]
+        },
+        "timeFrom": "2026-05-23T15:54:43+01:00",
+        "timeTo": "2026-05-23T16:54:43+01:00",
+        "detailed": false
+    },
+    "services": [
+        {
+            "temporalData": {
+                "arrival": {
+                    "scheduleInternal": "2026-05-23T16:01:00",
+                    "scheduleAdvertised": "2026-05-23T16:01:00",
+                    "realtimeForecast": "2026-05-23T16:00:00",
+                    "isCancelled": false
+                },
+                "scheduledCallType": "ADVERTISED_SET_DOWN",
+                "realtimeCallType": "ADVERTISED_SET_DOWN",
+                "displayAs": "CALL",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "platform": {
+                    "planned": "8",
+                    "forecast": "8"
+                }
+            },
+            "scheduleMetadata": {
+                "uniqueIdentity": "gb-nr:X51340:2026-05-23",
+                "namespace": "gb-nr",
+                "identity": "X51340",
+                "departureDate": "2026-05-23",
+                "operator": {
+                    "code": "TL",
+                    "name": "Thameslink"
+                },
+                "modeType": "TRAIN",
+                "inPassengerService": true
+            },
+            "origin": [
+                {
+                    "location": {
+                        "description": "Cambridge",
+                        "longCodes": [
+                            "CAMBDGE"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T14:51:00",
+                        "scheduleAdvertised": "2026-05-23T14:51:00"
+                    }
+                }
+            ],
+            "destination": [
+                {
+                    "location": {
+                        "description": "London Kings Cross",
+                        "longCodes": [
+                            "KNGX"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T16:01:00",
+                        "scheduleAdvertised": "2026-05-23T16:01:00"
+                    }
+                }
+            ]
+        },
+        {
+            "temporalData": {
+                "departure": {
+                    "scheduleInternal": "2026-05-23T16:06:00",
+                    "scheduleAdvertised": "2026-05-23T16:06:00",
+                    "realtimeNoReport": false,
+                    "isCancelled": true,
+                    "cancellationReasonCode": "IA"
+                },
+                "scheduledCallType": "ADVERTISED_PICK_UP",
+                "realtimeCallType": "ADVERTISED_PICK_UP",
+                "displayAs": "CANCELLED",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "platform": {
+                    "planned": "10",
+                    "forecast": "10"
+                },
+                "line": {
+                    "planned": "F"
+                }
+            },
+            "scheduleMetadata": {
+                "uniqueIdentity": "gb-nr:W27974:2026-05-23",
+                "namespace": "gb-nr",
+                "identity": "W27974",
+                "departureDate": "2026-05-23",
+                "operator": {
+                    "code": "GN",
+                    "name": "Great Northern"
+                },
+                "modeType": "TRAIN",
+                "inPassengerService": true
+            },
+            "origin": [
+                {
+                    "location": {
+                        "description": "London Kings Cross",
+                        "longCodes": [
+                            "KNGX"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T16:06:00",
+                        "scheduleAdvertised": "2026-05-23T16:06:00"
+                    }
+                }
+            ],
+            "destination": [
+                {
+                    "location": {
+                        "description": "Letchworth",
+                        "longCodes": [
+                            "LTCE"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T17:02:00",
+                        "scheduleAdvertised": "2026-05-23T17:02:00"
+                    }
+                }
+            ]
+        },
+        {
+            "temporalData": {
+                "departure": {
+                    "scheduleInternal": "2026-05-23T16:12:00",
+                    "scheduleAdvertised": "2026-05-23T16:12:00",
+                    "realtimeForecast": "2026-05-23T16:12:00",
+                    "isCancelled": false
+                },
+                "scheduledCallType": "ADVERTISED_PICK_UP",
+                "realtimeCallType": "ADVERTISED_PICK_UP",
+                "displayAs": "CALL",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "platform": {
+                    "planned": "8",
+                    "actual": "8"
+                },
+                "line": {
+                    "planned": "F"
+                },
+                "numberOfVehicles": 12,
+                "allocationIndex": 0
+            },
+            "scheduleMetadata": {
+                "uniqueIdentity": "gb-nr:X51702:2026-05-23",
+                "namespace": "gb-nr",
+                "identity": "X51702",
+                "departureDate": "2026-05-23",
+                "operator": {
+                    "code": "TL",
+                    "name": "Thameslink"
+                },
+                "modeType": "TRAIN",
+                "inPassengerService": true
+            },
+            "origin": [
+                {
+                    "location": {
+                        "description": "London Kings Cross",
+                        "longCodes": [
+                            "KNGX"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T16:12:00",
+                        "scheduleAdvertised": "2026-05-23T16:12:00"
+                    }
+                }
+            ],
+            "destination": [
+                {
+                    "location": {
+                        "description": "Peterborough",
+                        "longCodes": [
+                            "PBRO"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T17:36:00",
+                        "scheduleAdvertised": "2026-05-23T17:36:00"
+                    }
+                }
+            ]
+        },
+        {
+            "temporalData": {
+                "arrival": {
+                    "scheduleInternal": "2026-05-23T16:16:00",
+                    "scheduleAdvertised": "2026-05-23T16:16:00",
+                    "realtimeForecast": "2026-05-23T16:18:00",
+                    "isCancelled": false
+                },
+                "scheduledCallType": "ADVERTISED_SET_DOWN",
+                "realtimeCallType": "ADVERTISED_SET_DOWN",
+                "displayAs": "CALL",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "platform": {
+                    "planned": "8",
+                    "forecast": "8"
+                },
+                "numberOfVehicles": 12,
+                "allocationIndex": 0
+            },
+            "scheduleMetadata": {
+                "uniqueIdentity": "gb-nr:X51364:2026-05-23",
+                "namespace": "gb-nr",
+                "identity": "X51364",
+                "departureDate": "2026-05-23",
+                "operator": {
+                    "code": "TL",
+                    "name": "Thameslink"
+                },
+                "modeType": "TRAIN",
+                "inPassengerService": true
+            },
+            "origin": [
+                {
+                    "location": {
+                        "description": "Peterborough",
+                        "longCodes": [
+                            "PBRO"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T14:53:00",
+                        "scheduleAdvertised": "2026-05-23T14:53:00"
+                    }
+                }
+            ],
+            "destination": [
+                {
+                    "location": {
+                        "description": "London Kings Cross",
+                        "longCodes": [
+                            "KNGX"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T16:16:00",
+                        "scheduleAdvertised": "2026-05-23T16:16:00"
+                    }
+                }
+            ]
+        },
+        {
+            "temporalData": {
+                "departure": {
+                    "scheduleInternal": "2026-05-23T16:42:00",
+                    "scheduleAdvertised": "2026-05-23T16:42:00",
+                    "realtimeNoReport": false,
+                    "isCancelled": true,
+                    "cancellationReasonCode": "TG"
+                },
+                "scheduledCallType": "ADVERTISED_PICK_UP",
+                "realtimeCallType": "ADVERTISED_PICK_UP",
+                "displayAs": "CANCELLED",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "platform": {
+                    "planned": "10",
+                    "forecast": "10"
+                },
+                "line": {
+                    "planned": "FX"
+                }
+            },
+            "scheduleMetadata": {
+                "uniqueIdentity": "gb-nr:C93012:2026-05-23",
+                "namespace": "gb-nr",
+                "identity": "C93012",
+                "departureDate": "2026-05-23",
+                "operator": {
+                    "code": "GN",
+                    "name": "Great Northern"
+                },
+                "modeType": "TRAIN",
+                "inPassengerService": true
+            },
+            "origin": [
+                {
+                    "location": {
+                        "description": "London Kings Cross",
+                        "longCodes": [
+                            "KNGX"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T16:42:00",
+                        "scheduleAdvertised": "2026-05-23T16:42:00"
+                    }
+                }
+            ],
+            "destination": [
+                {
+                    "location": {
+                        "description": "Peterborough",
+                        "longCodes": [
+                            "PBRO"
+                        ]
+                    },
+                    "temporalData": {
+                        "scheduleInternal": "2026-05-23T17:53:00",
+                        "scheduleAdvertised": "2026-05-23T17:53:00"
+                    }
+                }
+            ]
+        }
+    ],
+    "reasons": [
+        {
+            "type": "CANCEL",
+            "code": "IA",
+            "system": "TRUST",
+            "shortText": "signal failure",
+            "longText": "a signal failure"
+        },
+        {
+            "type": "CANCEL",
+            "code": "TG",
+            "system": "TRUST",
+            "shortText": "issue with train crew",
+            "longText": "an issue with the train crew"
+        }
+    ]
+}

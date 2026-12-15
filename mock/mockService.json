@@ -52,44 +52,6 @@
         {
             "temporalData": {
                 "arrival": {
-                    "scheduleInternal": "2026-07-12T09:51:00",
-                    "scheduleAdvertised": "2026-07-12T09:51:00",
-                    "realtimeForecast": "2026-07-12T09:51:00",
-                    "isCancelled": false
-                },
-                "departure": {
-                    "scheduleInternal": "2026-07-12T09:53:00",
-                    "scheduleAdvertised": "2026-07-12T09:53:00",
-                    "realtimeForecast": "2026-07-12T09:53:00",
-                    "isCancelled": false
-                },
-                "scheduledCallType": "ADVERTISED_OPEN",
-                "realtimeCallType": "ADVERTISED_OPEN",
-                "displayAs": "CALL",
-                "isInterpolated": false
-            },
-            "locationMetadata": {
-                "platform": {
-                    "planned": "1",
-                    "forecast": "1"
-                },
-                "numberOfVehicles": 7,
-                "allocationIndex": 0
-            },
-            "location": {
-                "namespace": "gb-nr",
-                "description": "Wakefield Westgate",
-                "shortCodes": [
-                    "WKF"
-                ],
-                "longCodes": [
-                    "WKFLDWG"
-                ]
-            }
-        },
-        {
-            "temporalData": {
-                "arrival": {
                     "scheduleInternal": "2026-07-12T10:10:00",
                     "scheduleAdvertised": "2026-07-12T10:10:00",
                     "realtimeForecast": "2026-07-12T10:09:00",
@@ -122,44 +84,6 @@
                 ],
                 "longCodes": [
                     "DONC"
-                ]
-            }
-        },
-        {
-            "temporalData": {
-                "arrival": {
-                    "scheduleInternal": "2026-07-12T10:43:00",
-                    "scheduleAdvertised": "2026-07-12T10:43:00",
-                    "realtimeForecast": "2026-07-12T10:42:00",
-                    "isCancelled": false
-                },
-                "departure": {
-                    "scheduleInternal": "2026-07-12T10:45:00",
-                    "scheduleAdvertised": "2026-07-12T10:45:00",
-                    "realtimeForecast": "2026-07-12T10:45:00",
-                    "isCancelled": false
-                },
-                "scheduledCallType": "ADVERTISED_OPEN",
-                "realtimeCallType": "ADVERTISED_OPEN",
-                "displayAs": "CALL",
-                "isInterpolated": false
-            },
-            "locationMetadata": {
-                "platform": {
-                    "planned": "1",
-                    "forecast": "1"
-                },
-                "numberOfVehicles": 7,
-                "allocationIndex": 0
-            },
-            "location": {
-                "namespace": "gb-nr",
-                "description": "Grantham",
-                "shortCodes": [
-                    "GRA"
-                ],
-                "longCodes": [
-                    "GTHM"
                 ]
             }
         },

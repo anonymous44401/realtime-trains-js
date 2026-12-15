@@ -23,7 +23,8 @@ Contributing is super easy. Follow the steps below:
 3. Familiarise yourself with the above contributing guidelines
 4. Create an issue on the appropriate repository with the "enhancement" tag
 5. Make your changes
-6. Open a pull request - remember not all pull requests will be merged
+6. Make sure you run `npm test` to ensure all tests have passed. Fix any issues with failed tests 
+7. Open a pull request - remember not all pull requests will be merged. Pull requests with failed tests are unlikely to be merged
 
 ## Bug Reporting
 
