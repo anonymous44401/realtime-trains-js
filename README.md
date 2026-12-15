@@ -57,19 +57,19 @@ You'll need an account for the [Realtime Trains API](https://api-portal.rtt.io/w
 ###### The example below will return all CRS codes and TIPLOCs for London Liverpool Street.
 
 ```js
-rtt.lookup(null, "London Liverpool Street")
+rtt.lookup(null, "London Liverpool Street");
 ```
 
 ###### The example below will return the location(s) for LST (London Liverpool Street).
 
 ```js
-rtt.lookup("LST", null)
+rtt.lookup("LST", null);
 ```
 
 ###### The example below will return a boolean (true/false) if LST is a code for London Liverpool Street.
 
 ```js
-rtt.lookup("LST", "London Liverpool Street")
+rtt.lookup("LST", "London Liverpool Street");
 ```
 
 #### Get Departures
@@ -77,7 +77,7 @@ rtt.lookup("LST", "London Liverpool Street")
 ###### The example below will return the departure board for London King's Cross at the time you run the program.
 
 ```js
-rtt.get_departures("KNGX")
+rtt.getDepartures("KNGX");
 ```
 
 #### Get Service
@@ -85,7 +85,7 @@ rtt.get_departures("KNGX")
 ###### The example below will return the service information of G28171 at the time you run the program.
 
 ```js
-rtt.get_service("G28171")
+rtt.getService("G28171");
 ```
 
 More in-depth examples can be found on our [examples page](https://github.com/anonymous44401/realtime-trains-js/wiki/Examples).
