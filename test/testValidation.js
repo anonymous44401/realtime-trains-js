@@ -141,6 +141,26 @@ describe('validateTime', () => {
             InvalidTimeProvided
         );
     });
+
+    // Test time out of range, without colons
+    it('Throws an InvalidTimeProvided Error', () => {
+        const time = "3100";
+
+        assert.throws(
+            () => validateTime(time),
+            InvalidTimeProvided
+        );
+    });
+
+    // Test time out of range, with colons
+    it('Throws an InvalidTimeProvided Error', () => {
+        const time = "00:60";
+
+        assert.throws(
+            () => validateTime(time),
+            InvalidTimeProvided
+        );
+    });
 });
 
 
@@ -187,7 +207,7 @@ describe('validateTIPLOC', () => {
 describe('validateUID', () => {
     // Test UID in range
     it('Returns the UID (valid UID)', () => {
-        const uid = "S12345";
+        const uid = "A12345";
 
         assert.ok(validateUID(uid) === uid);
     });
@@ -212,7 +232,27 @@ describe('validateUID', () => {
 
     // Test UID out of range
     it('Throws an InvalidUIDProvided Error', () => {
-        const uid = "SE12345";
+        const uid = "AB12345";
+
+        assert.throws(
+            () => validateUID(uid),
+            InvalidUIDProvided
+        );
+    });
+
+    // Test UID out of range
+    it('Throws an InvalidUIDProvided Error', () => {
+        const uid = "123456";
+
+        assert.throws(
+            () => validateUID(uid),
+            InvalidUIDProvided
+        );
+    });
+
+    // Test UID out of range
+    it('Throws an InvalidUIDProvided Error', () => {
+        const uid = "ABCDE";
 
         assert.throws(
             () => validateUID(uid),
