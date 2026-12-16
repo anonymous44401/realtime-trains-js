@@ -17,7 +17,7 @@ describe('LOOKUP', () => {
     // Code lookup tests
     describe('code lookup', () => {
         // Test a valid code
-        it('Test if valid code given', () => {
+        it('Test if found code given', () => {
             const looked = codeLookup("KNGX", mockData);
             const expected = [new LookupData('KNGX', 'London Kings Cross')];
 
@@ -25,7 +25,7 @@ describe('LOOKUP', () => {
         });
 
         // Test an invalid code
-        it('Test if invalid code given', () => {
+        it('Test if not found code given', () => {
             const looked = codeLookup("STOP", mockData);
             const expected = [];
 
@@ -37,7 +37,7 @@ describe('LOOKUP', () => {
     // Location lookup tests
     describe('location lookup', () => {
         // Test a valid location
-        it('Test if valid location given', () => {
+        it('Test if found location given', () => {
             const looked = locationLookup("Kings Cross", mockData);
             const expected = [
                 new LookupData('KGX', 'London Kings Cross'),
@@ -50,7 +50,7 @@ describe('LOOKUP', () => {
         });
 
         // Test an invalid location
-        it('Test if invalid location given', () => {
+        it('Test if not found location given', () => {
             const looked = locationLookup("King's Cross", mockData);
             const expected = [];
 
@@ -62,7 +62,7 @@ describe('LOOKUP', () => {
     // Lookup check tests
     describe('lookup check', () => {
         // Test a valid location and code
-        it('Test if valid location and code given', () => {
+        it('Test if matching location and code given', () => {
             const looked = lookupCheck("KGX", "London Kings Cross", mockData);
             const expected = true;
 
@@ -70,7 +70,7 @@ describe('LOOKUP', () => {
         });
 
         // Test an invalid location and code
-        it('Test if invalid location and code given', () => {
+        it('Test if not matching location and code given', () => {
             const looked = lookupCheck("KGX", "King's Cross", mockData);
             const expected = false;
 

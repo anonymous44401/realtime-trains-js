@@ -27,7 +27,7 @@ describe('VALIDATION', () => {
         });
 
         // Test times 2 hours apart
-        it('Returns a delay of 2 hours', () => {
+        it('Test delay of 2 hours', () => {
             const dateTo = "2027-01-01 12:00:00";
             const checked = checkTimes(dateFrom, dateTo);
 
@@ -36,7 +36,7 @@ describe('VALIDATION', () => {
         });
 
         // Test times 2 days apart
-        it('Returns a delay of 2 days', () => {
+        it('Test delay of 2 days', () => {
             const dateTo = "2027-01-03 10:00:00";
             const checked = checkTimes(dateFrom, dateTo);
 
@@ -45,14 +45,14 @@ describe('VALIDATION', () => {
         });
 
         // Test times that are equal
-        it('Returns a delay of 0 minutes', () => {
+        it('Test delay of 0 minutes', () => {
             const checked = checkTimes(dateFrom, dateFrom);
             assert.ok(checked === 0);
 
         });
 
         // Test a timeFrom that is after the dateTo
-        it('Throws an InvalidDateRangeProvided Error', () => {
+        it('Test timeFrom after dateTo', () => {
             const dateTo = "2027-01-01 09:00:00";
 
             assert.throws(
@@ -66,7 +66,7 @@ describe('VALIDATION', () => {
     // Test validateDate
     describe('validateDate', () => {
         // Test date in range
-        it('Returns the date (valid date)', () => {
+        it('Test valid date', () => {
             const date = "2027-01-01";
             const validatedDate = validateDate(date);
 
@@ -75,7 +75,7 @@ describe('VALIDATION', () => {
         });
 
         // Test date in range
-        it('Returns the date (valid date)', () => {
+        it('Test valid date', () => {
             const date = "2027-12-31";
             const validatedDate = validateDate(date);
 
@@ -84,7 +84,7 @@ describe('VALIDATION', () => {
         });
 
         // Test date out of range, with dashes (/) instead of hyphens (-)
-        it('Throws an InvalidDateProvided Error', () => {
+        it('Test invalid date', () => {
             const date = "2027/01/32";
 
             assert.throws(
@@ -94,7 +94,7 @@ describe('VALIDATION', () => {
         });
 
         // Test date out of range
-        it('Throws an InvalidDateProvided Error', () => {
+        it('Test invalid date', () => {
             const date = "2027-13-30";
 
             assert.throws(
@@ -108,7 +108,7 @@ describe('VALIDATION', () => {
     // Test validateTime
     describe('validateTime', () => {
         // Test time in range, with colons
-        it('Returns the time (valid time)', () => {
+        it('Test valid time, with colons', () => {
             const time = "10:00:00";
             const validatedTime = validateTime(time);
 
@@ -117,7 +117,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time in range, without colons
-        it('Returns the time (valid time)', () => {
+        it('Test valid time, without colons', () => {
             const time = "100000";
             const validatedTime = validateTime(time);
 
@@ -126,7 +126,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time out of range, with colons
-        it('Throws an InvalidTimeProvided Error', () => {
+        it('Test invalid time, with colons', () => {
             const time = "00:00:60";
 
             assert.throws(
@@ -136,7 +136,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time out of range, with colons
-        it('Throws an InvalidTimeProvided Error', () => {
+        it('Test invalid time, with colons', () => {
             const time = "00:60:00";
 
             assert.throws(
@@ -146,7 +146,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time out of range, without colons
-        it('Throws an InvalidTimeProvided Error', () => {
+        it('Test invalid time, without colons', () => {
             const time = "310000";
 
             assert.throws(
@@ -156,7 +156,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time out of range, without colons
-        it('Throws an InvalidTimeProvided Error', () => {
+        it('Test invalid time, without colons', () => {
             const time = "3100";
 
             assert.throws(
@@ -166,7 +166,7 @@ describe('VALIDATION', () => {
         });
 
         // Test time out of range, with colons
-        it('Throws an InvalidTimeProvided Error', () => {
+        it('Test invalid time, with colons', () => {
             const time = "00:60";
 
             assert.throws(
@@ -180,14 +180,14 @@ describe('VALIDATION', () => {
     // Test validateTIPLOC
     describe('validateTIPLOC', () => {
         // Test TIPLOC in range
-        it('Returns the TIPLOC (valid TIPLOC)', () => {
+        it('Test 3 digit TIPLOC/CRS', () => {
             const tiploc = "PBO";
 
             assert.ok(validateTIPLOC(tiploc) === tiploc);
         });
 
         // Test TIPLOC in range
-        it('Returns the TIPLOC (valid TIPLOC)', () => {
+        it('Test 7 digit TIPLOC/CRS', () => {
             const tiploc = "PETERBO";
 
             assert.ok(validateTIPLOC(tiploc) === tiploc);
@@ -195,7 +195,7 @@ describe('VALIDATION', () => {
 
 
         // Test TIPLOC out of range
-        it('Throws an InvalidTIPLOCProvided Error', () => {
+        it('Test 2 digit TIPLOC/CRS', () => {
             const tiploc = "PB";
 
             assert.throws(
@@ -204,7 +204,7 @@ describe('VALIDATION', () => {
             );
         });
 
-        it('Test TIPLOC too long', () => {
+        it('Test 8 digit TIPLOC/CRS', () => {
             const tiploc = "PBOROUGH";
 
             assert.throws(

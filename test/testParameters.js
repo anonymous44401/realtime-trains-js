@@ -18,7 +18,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when only a TIPLOC is given
-    it('Test if only TIPLOC given', () => {
+    it('Test only TIPLOC given', () => {
         const parameters = createParameters("KNGX", "", "", "", "", "", "", false, false);
         const expectedParams = {
             "code": "gb-nr:KNGX",
@@ -35,7 +35,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC, both filters are given and timeTolerance and detailed are true
-    it('Test if TIPLOC, both filters given and timeTolerance and detailed are true', () => {
+    it('Test TIPLOC & both filters given. timeTolerance and detailed are true', () => {
         const parameters = createParameters("KNGX", "PBRO", "YORK", "", "", "", "", true, true);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -52,7 +52,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC and a timeFrom are given
-    it('Test if TIPLOC and a timeFrom given', () => {
+    it('Test TIPLOC and timeFrom given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "", "", "", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -68,7 +68,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC, a timeFrom and timeTo are given
-    it('Test if TIPLOC, a timeFrom and timeTo given', () => {
+    it('Test TIPLOC, timeFrom and timeTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "", "23:59:59", "", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -84,7 +84,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC and timeTo are given
-    it('Test if TIPLOC and timeTo given', () => {
+    it('Test TIPLOC and timeTo given', () => {
         const parameters = createParameters("KNGX", "", "", "", "", "23:59:59", "", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -100,7 +100,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC and dateFrom are given
-    it('Test if TIPLOC and dateFrom given', () => {
+    it('Test TIPLOC and dateFrom given', () => {
         const parameters = createParameters("KNGX", "", "", "", "2027-01-01", "", "", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -116,7 +116,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC, dateFrom and dateTo are given
-    it('Test if TIPLOC, dateFrom and dateTo given', () => {
+    it('Test TIPLOC, dateFrom and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "", "2027-01-01", "", "2027-01-01", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -132,7 +132,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC, timeFrom, dateFrom and dateTo are given
-    it('Test if TIPLOC, timeFrom, dateFrom and dateTo given', () => {
+    it('Test TIPLOC, timeFrom, dateFrom and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "2027-01-01", "", "2027-01-01", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -148,7 +148,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when a TIPLOC, timeFrom, dateFrom, timeTo and dateTo are given
-    it('Test if TIPLOC, timeFrom, dateFrom, timeTo and dateTo given', () => {
+    it('Test TIPLOC, timeFrom, dateFrom, timeTo and dateTo given', () => {
         const parameters = createParameters("KNGX", "", "", "10:00:00", "2027-01-01", "15:00:00", "2027-01-01", false, false);
         const expected = {
             "code": "gb-nr:KNGX",
@@ -164,7 +164,7 @@ describe('PARAMETERS', () => {
     });
 
     // Test when all parameters are given
-    it('Test if all parameters are given', () => {
+    it('Test all parameters are given', () => {
         const parameters = createParameters("KNGX", "PBRO", "YORK", "10:00:00", "2027-01-01", "15:00:00", "2027-01-01", true, true);
         const expected = {
             "code": "gb-nr:KNGX",
