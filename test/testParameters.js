@@ -3,9 +3,9 @@ import { InvalidTIPLOCProvided } from "../lib/internal/errors.js";
 import { createParameters } from "../lib/internal/utilities.js";
 import { describe, it } from "mocha";
 
-// Test createParameters
-describe('createParameters', () => {
+describe('PARAMETERS', () => {
 
+    // Test createParameters
     // No edge case parameters are tested here; validation is tested in "testValidation.js"
 
 

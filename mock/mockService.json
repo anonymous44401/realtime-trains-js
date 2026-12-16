@@ -131,6 +131,39 @@
         },
         {
             "temporalData": {
+                "pass": {
+                    "scheduleInternal": "2026-07-12T11:15:00",
+                    "realtimeActual": "2026-07-12T11:15:00",
+                    "realtimeInternalLateness": 0,
+                    "isCancelled": false
+                },
+                "displayAs": "PASS",
+                "isInterpolated": false
+            },
+            "locationMetadata": {
+                "line": {
+                    "planned": "FL",
+                    "actual": "FL"
+                },
+                "path": {
+                    "actual": "FL"
+                },
+                "numberOfVehicles": 7,
+                "allocationIndex": 0
+            },
+            "location": {
+                "namespace": "gb-nr",
+                "description": "Huntingdon",
+                "shortCodes": [
+                    "HUN"
+                ],
+                "longCodes": [
+                    "HNTNGDN"
+                ]
+            }
+        },
+        {
+            "temporalData": {
                 "arrival": {
                     "scheduleInternal": "2026-07-12T11:53:00",
                     "scheduleAdvertised": "2026-07-12T11:55:00",
