@@ -32,7 +32,6 @@ If you're familiar with [`realtime-trains-py`](https://github.com/anonymous44401
 
 Check out the [documentation](https://github.com/anonymous44401/realtime-trains-js/wiki/Home).
 
-
 ## Installation Instructions
 
 To install this library, you should either clone, fork or download the [repository](https://github.com/anonymous44401/realtime-trains-js) onto your device.
@@ -51,25 +50,24 @@ You'll need an account for the [Realtime Trains API](https://api-portal.rtt.io/w
 
 ## Examples
 
-
 #### Lookup
 
 ###### The example below will return all CRS codes and TIPLOCs for London Liverpool Street.
 
 ```js
-rtt.lookup(null, "London Liverpool Street");
+await rtt.lookup("London Liverpool Street");
 ```
 
 ###### The example below will return the location(s) for LST (London Liverpool Street).
 
 ```js
-rtt.lookup("LST", null);
+await rtt.lookup(null, "LST");
 ```
 
 ###### The example below will return a boolean (true/false) if LST is a code for London Liverpool Street.
 
 ```js
-rtt.lookup("LST", "London Liverpool Street");
+await rtt.lookup("London Liverpool Street", "LST");
 ```
 
 #### Get Departures
@@ -77,7 +75,7 @@ rtt.lookup("LST", "London Liverpool Street");
 ###### The example below will return the departure board for London King's Cross at the time you run the program.
 
 ```js
-rtt.getDepartures("KNGX");
+await rtt.getDepartures("KNGX");
 ```
 
 #### Get Service
@@ -85,7 +83,7 @@ rtt.getDepartures("KNGX");
 ###### The example below will return the service information of G28171 at the time you run the program.
 
 ```js
-rtt.getService("G28171");
+await rtt.getService("G28171");
 ```
 
 More in-depth examples can be found on our [examples page](https://github.com/anonymous44401/realtime-trains-js/wiki/Examples).
